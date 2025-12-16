@@ -1,0 +1,23 @@
+{
+    "name": "wp-boilerplate-starter",
+    "version": "1.0.0",
+    "description": "A modern WordPress plugin boilerplate with Feature-Based (DDD) architecture.",
+    "author": "Your Name",
+    "license": "GPL-2.0-or-later",
+    "scripts": {
+        "start": "wp-scripts start",
+        "build": "wp-scripts build",
+        "lint:js": "wp-scripts lint-js",
+        "lint:css": "wp-scripts lint-style",
+        "lint:pkg-json": "wp-scripts lint-pkg-json",
+        "format": "wp-scripts format",
+        "packages-update": "wp-scripts packages-update"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "^27.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=9.0.0"
+    }
+}
